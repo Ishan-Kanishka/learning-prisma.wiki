@@ -12,6 +12,6 @@
 
 This will:
 
-Create a prisma folder with schema.prisma inside.
+**Create a prisma folder with schema.prisma inside.**
 
-Add .env file for DB connection.
+**Add .env file for DB connection.**
