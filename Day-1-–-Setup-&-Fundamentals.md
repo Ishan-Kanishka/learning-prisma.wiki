@@ -1,9 +1,17 @@
 # Welcome to the learning-prisma wiki!
 
-## 🔹 Step 1: Create the Repo
+## 🔹 Step 1: Setup Node.js Project
 
-Go to GitHub → Create new repo → Name it learning-prisma.
+mkdir learning-prisma
+cd learning-prisma
+npm init -y
+npm install prisma --save-dev
+npm install @prisma/client
+npx prisma init
 
-Add a README.md (just a short description like “My fast-track Prisma learning notes”).
 
-Enable Wiki in repo settings (should be on by default).
+This will:
+
+Create a prisma folder with schema.prisma inside.
+
+Add .env file for DB connection.
