@@ -2,12 +2,12 @@
 
 ## 🔹 Step 1: Setup Node.js Project
 
-mkdir learning-prisma
-cd learning-prisma
-npm init -y
-npm install prisma --save-dev
-npm install @prisma/client
-npx prisma init
+* mkdir learning-prisma
+* cd learning-prisma
+* npm init -y
+* npm install prisma --save-dev
+* npm install @prisma/client
+* npx prisma init
 
 
 This will:
